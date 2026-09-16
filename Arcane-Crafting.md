@@ -48,7 +48,7 @@
 | `research` | ✅ | 前置研究 key（不填就不给写，所以是必填） |
 | `result` | ✅ | 产物物品栈：`{ "id": ..., "count": ... }` |
 | `aspects` | ✅ | 每次合成消耗的 vis，键为要素 tag，值为正整数（不能为空） |
-| `pattern` | shaped ✅ | 1~3 行字符串，每行 1~3 个字符；空格表示空位 |
+| `pattern` | shaped ✅ | 1-3 行字符串，每行 1-3 个字符；空格表示空位 |
 | `key` | shaped ✅ | 字符 → 原料（`item` / `tag`） |
 | `mirrored` | ❌ | 默认 `false`，`true` 时图案可以左右镜像 |
 | `ingredients` | shapeless ✅ | 原料数组，元素写法同上（可带 `count`） |
